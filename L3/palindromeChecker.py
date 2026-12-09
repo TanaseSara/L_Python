@@ -16,6 +16,6 @@ while True:
 
     rezultat = is_palindrome(cuvant)
     if rezultat:
-        print(f"True -> '{cuvant}' ESTE palindrom!")
+        print(f"True -> '{cuvant}' ESTE palindrom! (Inversul lui este '{cuvant[::-1]}')")
     else:
-        print(f"False -> '{cuvant}' NU este palindrom.")
+        print(f"False -> '{cuvant}' NU este palindrom. (Inversul lui este '{cuvant[::-1]}')")
